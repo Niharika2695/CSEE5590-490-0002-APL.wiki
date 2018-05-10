@@ -20,7 +20,7 @@ you can speak what you to tell to google.
 # LISTENING SECTION
 
 ## 1.Listening section: We can write what we want
-
+![listening section](https://github.com/Niharika2695/CSEE5590-490-0002-APL/blob/master/Android-Speech-to-Text-Example-master/Android-Speech-to-Text-Example-master/Screenshot_20180509-233047.jpg)
 once we complete writing
 
 ## 2.You can listen to it what you have written by clicking ## “LISTEN”  
