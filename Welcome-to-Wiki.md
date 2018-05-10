@@ -1,5 +1,10 @@
 ## SPEECH TO TEXT
 ## TEXT TO SPEECH
+# PROBLEM FACED:
+ Add Speech-To-Text, Text-To-Speech and SQLite it makes efficient by application.
+
+## APP USED FOR TALKING: 
+In this database is more efficient.
 
 # SPEAKING SECTION
 
