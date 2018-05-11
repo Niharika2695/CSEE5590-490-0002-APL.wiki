@@ -38,11 +38,10 @@ you can speak what you to tell to google.
 ![final personal list](https://github.com/Niharika2695/CSEE5590-490-0002-APL/blob/master/Android-Speech-to-Text-Example-master/Android-Speech-to-Text-Example-master/Screenshot_20180509-233217.jpg)
 
 
+# CODE
 
+<img src="https://image.ibb.co/eu2W0d/Screen_Shot_2018_05_11_at_7_55_53_AM.png" alt="Screen_Shot_2018_05_11_at_7_55_53_AM" border="0">
 
+<img src="https://preview.ibb.co/eWKdfd/Screen_Shot_2018_05_11_at_7_55_35_AM.png" alt="Screen_Shot_2018_05_11_at_7_55_35_AM" border="0">
 
-
-
-
-
-
+<img src="https://preview.ibb.co/detFRJ/Screen_Shot_2018_05_11_at_7_55_18_AM.png" alt="Screen_Shot_2018_05_11_at_7_55_18_AM" border="0">
